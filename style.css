@@ -1,0 +1,141 @@
+.brand-logo{
+    width: 100;
+    object-fit: contain;
+    margin-top: 80px;
+}
+.hero-img{
+    height: 310px !important;
+   width: auto !important;
+}
+.step-icon{
+    margin-top: 90px;
+}
+h3{
+    margin-top: 30px;
+}
+p{
+    margin-top: 20px;
+}
+h1{
+    margin-top: 60px;
+}
+.custom-margin{
+    margin-top: 40px ;
+}
+h6{
+    margin-top: 30px;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+
+.testimonial-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.testimonial-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.testimonial-card {
+  background-color: rgb(235, 236, 237);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.testimonial-footer {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.testimonial-footer img {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  margin-right: 15px;
+}
+
+.testimonial-info .stars {
+  color: #ffc107;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.testimonial-info strong {
+  display: block;
+}
+
+.testimonial-info span {
+  font-size: 13px;
+  color: #777;
+}
+.right-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px; 
+    margin-right: 50px;
+}
+
+.form-input {
+    padding: 10px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color:  #f8f9fa;
+    border: none;
+}
+
+.black-btn {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+.container{
+    min-height: 250px;
+}
+
+.navbar {
+  padding-top: 2px !important;
+  padding-bottom: 2px !important;
+  min-height: 20px !important;
+}
+
+
+.navbar-brand {
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+
+.navbar-nav .nav-link {
+  color: black !important;
+  font-size: 15px;
+  padding: 5px 10px !important;
+  line-height: 1;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #555 !important;
+}
+  
